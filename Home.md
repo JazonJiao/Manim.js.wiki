@@ -1,1 +1,2 @@
-Welcome to the Manim.js wiki!
+# Getting Started
+Download the Manim.js file
